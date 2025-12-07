@@ -1,0 +1,34 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# Data files (optional - you might want to track some)
+data/raw/*.pdf
+data/extracted/*.txt
+data/processed/*.txt
+data/processed/*.json
+
+# API keys and sensitive files
+*.key
+secrets/
+
+# Output files
+outputs/resumes/*.pdf
+outputs/linkedin/*.md
+
+# Temporary files
+*.tmp
+*.log
